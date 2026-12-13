@@ -1,0 +1,72 @@
+.gate{min-height:100dvh;display:flex;flex-direction:column;background:#f8f8f8}
+.gate .topbar{display:flex;min-height:70px;height:76px;padding-block:0}
+.access-wrap{flex:1;display:grid;place-items:center;padding:46px 30px 32px}
+.access-card{display:grid;grid-template-columns:1.06fr 1fr;width:min(100%,1040px);min-height:566px;border-radius:16px;overflow:hidden;background:white;box-shadow:0 14px 50px #00000008,0 0 0 1px #16161612}
+.cover{display:flex;flex-direction:column;justify-content:space-between;gap:42px;padding:56px 44px 34px;background:#161616;color:white;min-width:0}
+.micro,.cover-caption{color:#bebebe;display:flex;align-items:center;gap:12px;font-size:11px;font-weight:500;letter-spacing:.16em}
+.thin-rule{height:1px;width:24px;background:#a0a0a0}
+.cover h1{font-size:clamp(38px,4.2vw,58px);letter-spacing:-.04em;font-weight:650;line-height:1.2;margin:23px 0 15px}
+.cover p{color:#c0c0c0;font-size:16px;line-height:1.7}
+.chart-art{width:100%;display:block}
+.cover-caption{font:11px ui-monospace,monospace;color:#aaa;letter-spacing:.12em;justify-content:space-between;border-top:1px solid #333;padding-top:22px}
+.access-panel{padding:44px clamp(36px,4vw,66px);align-self:center}
+.choices{display:flex;gap:32px;margin-bottom:27px;border-bottom:1px solid #e7e7e7}
+.choices button{font-size:21px;line-height:1.4;font-weight:600;padding-bottom:15px;margin-bottom:-1px;border-bottom:2px solid transparent;color:#858585}
+.choices button[aria-pressed=true]{color:#151515;border-color:#151515}
+.access-panel form,.vault-dialog form{display:grid;gap:17px}
+.access-panel label,.vault-dialog label{display:grid;gap:7px;font-size:14px;font-weight:500}
+.access-panel input,.vault-dialog input:not([type=file]){display:block;width:100%;font-size:16px;height:46px;line-height:1.5;border-radius:7px;background:#fafafa;border:1px solid #dcdcdc;padding:0 14px;font-weight:400}
+.access-panel input:focus,.vault-dialog input:focus{outline:1.5px solid #191919;outline-offset:1px}
+.secret{position:relative}
+.secret button{position:absolute;inset:0 0 0 auto;width:46px;display:grid;place-items:center;color:#686868}
+.secret input{padding-right:45px}
+.main-action{background:#191919;color:white;display:flex;align-items:center;gap:12px;justify-content:center;font-weight:550;border-radius:7px;min-height:48px;font-size:15px;margin-top:5px;width:100%}
+.main-action:hover{background:#303030}
+.main-action:disabled{opacity:.6}
+.local-note,.gate-bottom,.vault-foot,.vault-control{display:flex;gap:8px;align-items:center;justify-content:center;color:#656565;font-size:13px;line-height:1.65}
+.local-note{margin-top:20px;align-items:start}
+.local-note svg,.gate-bottom svg,.storage-list svg{flex:none}
+.local-note svg{margin-top:3px}
+.gate-bottom{padding:4px 20px 30px}
+.warning{color:#943030;font-size:14px}
+.vault-control{color:#333;white-space:nowrap;padding:7px;font-size:14px}
+.vault-control:hover,.vault-foot:hover{color:black;text-decoration:underline}
+.vault-dialog{gap:18px!important}
+.vault-dialog [data-slot=dialog-description],.restore-name{overflow-wrap:anywhere}
+.vault-dialog [data-slot=dialog-header]{padding-right:15px;text-align:left}
+.vault-dialog .totals{display:grid;grid-template-columns:repeat(5,1fr);gap:3px;background:#f6f6f6;padding:17px 6px;border-radius:8px}
+.totals div{display:grid;text-align:center;font-size:12px;color:#666;gap:5px}
+.totals strong{font-size:22px;line-height:1.25;color:#191919;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.storage-list button{display:flex;align-items:center;gap:16px;width:100%;padding:17px 10px;border-bottom:1px solid #eee;text-align:left}
+.storage-list button:hover{background:#fafafa}
+.storage-list span{font-size:13px;line-height:1.6;color:#666}
+.storage-list strong{display:block;color:#191919;font-size:15px;margin-bottom:3px}
+.vault-dialog .restore-info,.restore-name{background:#f5f5f5;padding:12px 14px;font-size:14px;border-radius:7px;line-height:1.7}
+.vault-foot{padding:6px}
+@media(max-width:1030px) and (min-width:641px){.topbar .brand-caption,.topbar .brand strong span{display:none}.app-shell .topbar{gap:15px}.topbar .header-tools{gap:6px}.topbar nav{gap:12px}}
+@media(min-width:641px) and (max-width:900px){.topbar .vault-control span{display:none}.topbar nav{overflow-x:auto}.topbar .brand{gap:6px}.topbar{padding-inline:14px}}
+@media(max-width:800px){
+  .access-wrap{padding:26px 18px;display:flex;justify-content:center}
+  .access-card{max-width:460px;display:block;min-height:0;border-radius:12px}
+  .cover{padding:23px 25px;position:relative;overflow:hidden}
+  .cover h1{font-size:32px;margin:9px 0 0}
+  .cover-caption,.cover p{display:none}
+  .micro{font-size:9px}
+  .chart-art{width:43%;position:absolute;right:-3%;bottom:8%;opacity:.53}
+  html[lang=en] .chart-art{display:none}
+  .access-panel{padding:24px 25px}
+  .choices{margin-bottom:20px}
+  .choices button{font-size:18px;padding-bottom:11px}
+  .access-panel form{gap:13px}
+  .gate .topbar{height:62px;min-height:62px}
+  .gate-bottom{font-size:12px;padding-bottom:18px}
+}
+@media(max-width:640px){
+  .vault-control{font-size:12px;gap:4px;padding:6px 2px}
+  .topbar nav{min-width:0}
+  .topbar .header-tools{gap:8px}
+  .totals div{font-size:11px}
+  .vault-dialog .totals{padding-inline:3px}
+  .vault-dialog .storage-list button{padding:13px 2px}
+}
+@media(max-width:380px){.vault-control span{display:none}.access-panel{padding:20px}.totals div{font-size:10px}}
